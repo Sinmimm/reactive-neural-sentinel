@@ -2,3 +2,6 @@ cache/
 out/
 broadcast/
 .env
+
+__pycache__/
+*.pyc
