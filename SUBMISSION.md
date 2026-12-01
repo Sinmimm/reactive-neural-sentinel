@@ -4,7 +4,7 @@
 · **Track:** Reactive Meets AI
 · **Builder:** [@eunolaaa](https://dorahacks.io/builder/eunolaaa) (Sinmimm)
 · **Repo:** https://github.com/Sinmimm/reactive-neural-sentinel
-· **Demo video (2:42, < 3 min):** [docs/demo-video.mp4](https://github.com/Sinmimm/reactive-neural-sentinel/blob/main/docs/demo-video.mp4)
+· **Demo video (2:39, < 3 min):** [docs/demo-video.mp4](https://github.com/Sinmimm/reactive-neural-sentinel/blob/main/docs/demo-video.mp4)
 · **Status:** built, deployed, demoed end-to-end on testnet — **not yet submitted on DoraHacks** (submit is a final action, pending builder confirmation).
 
 ## What it is
@@ -203,7 +203,7 @@ builder's workdir and summarized in
 
 ## Links
 
-- Demo video: [docs/demo-video.mp4](https://github.com/Sinmimm/reactive-neural-sentinel/blob/main/docs/demo-video.mp4) (2:42)
+- Demo video: [docs/demo-video.mp4](https://github.com/Sinmimm/reactive-neural-sentinel/blob/main/docs/demo-video.mp4) (2:39)
 - Demo receipt: [docs/day2-demo-receipt.md](docs/day2-demo-receipt.md)
 - Model card: [ml/model-card.md](ml/model-card.md)
 - Model spec: [ml/spec.md](ml/spec.md)

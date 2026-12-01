@@ -62,7 +62,7 @@ thresholds 0.5 (flag) / 0.8 (quarantine). Training: `ml/train.py`.
 
 ## Demo
 
-- **Video (2:42):** [docs/demo-video.mp4](docs/demo-video.mp4) — narrated walkthrough of the live demo: small transfer → FLAG (0.7266), BIG transfer → QUARANTINE (0.8608), release after the 1-hour timelock.
+- **Video (2:39):** [docs/demo-video.mp4](docs/demo-video.mp4) — narrated walkthrough of the live demo: small transfer → FLAG (0.7266), BIG transfer → QUARANTINE (0.8608), release after the 1-hour timelock.
 - **Evidence:** [SUBMISSION.md](SUBMISSION.md) (full tx-hash table) and [docs/day2-demo-receipt.md](docs/day2-demo-receipt.md) — 3/3 demo loops + release, 2 Dec 2026 04:13–05:21 WIB, verified on-chain.
 
 ## Status
@@ -70,7 +70,7 @@ thresholds 0.5 (flag) / 0.8 (quarantine). Training: `ml/train.py`.
 - [x] Day 0 (1 Dec): repo + MCP plan/template, skeleton compiles, 3/3 tests green
 - [x] Day 1 (2 Dec): model trained, 4 contracts, 20 tests, Solidity-vs-Python agreement (max diff 2/1e6)
 - [x] Day 2 (2 Dec): testnet deploy + 3/3 full loops on-chain, quarantine proven, release proven
-- [x] Day 3 (2 Dec): demo video (2:42) + SUBMISSION.md; QA pending
+- [x] Day 3 (2 Dec): demo video (2:39) + SUBMISSION.md; QA pending
 - [ ] Day 4 (5 Dec): submit Build on DoraHacks (final action, needs builder confirmation)
 
 ## License
