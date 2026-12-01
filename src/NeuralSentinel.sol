@@ -60,6 +60,7 @@ contract NeuralSentinel is AbstractReactive {
     event Scored(address indexed from, address indexed to, uint256 value, uint256 score, bytes32 logKey);
     event WeightsUpdated(uint256 version);
     event OriginChanged(address indexed origin);
+    event CallbackChanged(address indexed callback);
 
     // `payable` so the contract can be funded at deployment.
     constructor(
@@ -86,6 +87,7 @@ contract NeuralSentinel is AbstractReactive {
     /// @notice Set after deploying the callback contract with this contract's address.
     function setCallback(address callback_) external onlyOwner {
         _callback = callback_;
+        emit CallbackChanged(callback_);
     }
 
     /// @notice Update the model weights (owner only, versioned for auditability).
