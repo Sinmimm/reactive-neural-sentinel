@@ -60,13 +60,18 @@ sender age, receiver age, sender burst), MLP 4→4→1 with algebraic-sigmoid
 activation (identical in Python and Solidity), fixed-point scale 1,000,000,
 thresholds 0.5 (flag) / 0.8 (quarantine). Training: `ml/train.py`.
 
+## Demo
+
+- **Video (2:42):** [docs/demo-video.mp4](docs/demo-video.mp4) — narrated walkthrough of the live demo: small transfer → FLAG (0.7266), BIG transfer → QUARANTINE (0.8608), release after the 1-hour timelock.
+- **Evidence:** [SUBMISSION.md](SUBMISSION.md) (full tx-hash table) and [docs/day2-demo-receipt.md](docs/day2-demo-receipt.md) — 3/3 demo loops + release, 2 Dec 2026 04:13–05:21 WIB, verified on-chain.
+
 ## Status
 
 - [x] Day 0 (1 Dec): repo + MCP plan/template, skeleton compiles, 3/3 tests green
 - [x] Day 1 (2 Dec): model trained, 4 contracts, 20 tests, Solidity-vs-Python agreement (max diff 2/1e6)
-- [ ] Day 2 (3 Dec): testnet deploy + ≥3 full loops on-chain, quarantine proven
-- [ ] Day 3 (4 Dec): dashboard + README + model card + demo video <3 min
-- [ ] Day 4 (5 Dec): submit Build on DoraHacks
+- [x] Day 2 (2 Dec): testnet deploy + 3/3 full loops on-chain, quarantine proven, release proven
+- [x] Day 3 (2 Dec): demo video (2:42) + SUBMISSION.md; QA pending
+- [ ] Day 4 (5 Dec): submit Build on DoraHacks (final action, needs builder confirmation)
 
 ## License
 
