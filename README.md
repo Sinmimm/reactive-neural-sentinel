@@ -63,7 +63,7 @@ thresholds 0.5 (flag) / 0.8 (quarantine). Training: `ml/train.py`.
 ## Status
 
 - [x] Day 0 (1 Dec): repo + MCP plan/template, skeleton compiles, 3/3 tests green
-- [ ] Day 1 (2 Dec): model trained, 4 contracts, ≥15 tests, Solidity-vs-Python agreement
+- [x] Day 1 (2 Dec): model trained, 4 contracts, 20 tests, Solidity-vs-Python agreement (max diff 2/1e6)
 - [ ] Day 2 (3 Dec): testnet deploy + ≥3 full loops on-chain, quarantine proven
 - [ ] Day 3 (4 Dec): dashboard + README + model card + demo video <3 min
 - [ ] Day 4 (5 Dec): submit Build on DoraHacks

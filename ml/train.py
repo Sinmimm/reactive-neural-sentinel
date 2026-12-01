@@ -73,7 +73,7 @@ def forward(X, W1, b1, W2, b2):
     return out, H
 
 
-def train(X, y, epochs=300, lr=0.05, seed=7):
+def train(X, y, epochs=2000, lr=0.5, seed=7):
     """Gradient descent manual (numpy) — aktivasi kustom, tidak pakai sklearn."""
     rng = np.random.default_rng(seed)
     W1 = rng.normal(0, 0.5, size=(4, 4))
@@ -100,9 +100,9 @@ def train(X, y, epochs=300, lr=0.05, seed=7):
         b2 -= lr * db2
         W1 -= lr * dW1
         b1 -= lr * db1
-        if ep % 50 == 0:
+        if ep % 200 == 0:
             acc = float(np.mean((p >= 0.5) == (y >= 0.5)))
-            print(f"epoch {ep}: train acc {acc:.4f}")
+            print(f"epoch {ep}: train acc {acc:.4f} | p mean {p.mean():.3f}")
     return W1, b1, W2, b2
 
 
@@ -126,6 +126,10 @@ def main():
     p_te, _ = forward(X[te], W1, b1, W2, b2)
     pred = (p_te >= 0.5).astype(int)
     acc = float(np.mean(pred == y[te].astype(int)))
+    m0 = float(p_te[y[te] == 0].mean())
+    m1 = float(p_te[y[te] == 1].mean())
+    print(f"held-out acc {acc:.4f} | mean p normal {m0:.3f} | mean p anomali {m1:.3f} | margin {m1-m0:.3f}")
+    assert m1 - m0 > 0.7, "margin terlalu kecil — model duduk di batas keputusan"
     tp = int(np.sum((pred == 1) & (y[te] == 1)))
     fp = int(np.sum((pred == 1) & (y[te] == 0)))
     tn = int(np.sum((pred == 0) & (y[te] == 0)))
